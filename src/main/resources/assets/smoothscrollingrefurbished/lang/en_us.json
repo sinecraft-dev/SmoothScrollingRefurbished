@@ -6,5 +6,6 @@
   "smoothscrollingrefurbished.option.scrollbarFriction": "Scrollbar Friction",
   "smoothscrollingrefurbished.option.scrollbarFriction.tooltip": "How fast the scrollbar will come to a stop\nHigher values make the scrollbar stop faster",
   "smoothscrollingrefurbished.option.pushBackStrength": "Pushback Strength",
-  "smoothscrollingrefurbished.option.pushBackStrength.tooltip": "How strong the scrollbar will be pushed back when going beyond the top or bottom\nHigher values make the scrollbar bounce less\n\nSet to MAX to disable"
+  "smoothscrollingrefurbished.option.pushBackStrength.tooltip": "How strong the scrollbar will be pushed back when going beyond the top or bottom\nHigher values make the scrollbar bounce less\n\nSet to MAX to disable",
+  "modmenu.descriptionTranslation.smoothscrollingrefurbished": "Changes most scrollbars in the game to scroll smoothly."
 }
